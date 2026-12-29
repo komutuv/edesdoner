@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Edes | Hesap Bilgileri</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center;
+  padding: 22px 16px; background: radial-gradient(ellipse at top,#d8ede5,transparent 72%),#f2f7f4;
+  color: #15382e; font: 15px system-ui,sans-serif;
+}
+main { width: 100%; max-width: 430px; min-width: 0; }
+h1 { font-size: 26px; text-align: center; margin: 0 0 20px; }
+.card {
+  padding: clamp(16px,5vw,24px); border-radius: 24px; color: white;
+  background: linear-gradient(145deg,#176550,#073a31); box-shadow: 0 14px 36px #073a3133;
+}
+.logo { display: inline-flex; background: white; border-radius: 10px; padding: 12px; }
+.logo img { display: block; width: 164px; height: auto; }
+.field { padding-top: 16px; margin-top: 17px; border-top: 1px solid #ffffff48; }
+.label { font-size: 11px; letter-spacing: 1px; font-weight: 700; color: #d8f3e8; margin: 0 0 6px; }
+.value { margin: 0; font-size: 21px; font-weight: 700; }
+#iban { font: 700 clamp(15px,4.4vw,20px)/1.5 ui-monospace,monospace; overflow-wrap: anywhere; }
+button,a { font: 650 14px system-ui,sans-serif; }
+button,.actions a {
+  display: flex; align-items: center; justify-content: center; width: 100%; min-height: 46px;
+  border-radius: 10px; padding: 10px; cursor: pointer; text-decoration: none;
+}
+.field button { margin-top: 10px; color: white; background: #ffffff1c; border: 1px solid #ffffff55; }
+.actions { display: grid; gap: 9px; margin-top: 16px; padding: 15px; border: 1px solid #d8e7df; border-radius: 18px; background: white; }
+#wa { background: #087548; color: white; }
+#sms { background: #e0f1e8; color: #124c37; }
+.all { background: white; color: #124c37; border: 1px solid #d5e5dc; }
+:focus-visible { outline: 3px solid #e6ad45; outline-offset: 3px; }
+#feedback { text-align: center; margin: 10px 0 0; min-height: 1.5em; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Hesap Bilgileri</h1>
+  <section class="card" aria-label="Banka hesap bilgileri">
+    <div class="logo"><img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjI3IiBoZWlnaHQ9IjQxIiB2aWV3Qm94PSIwIDAgMjI3IDQxIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPg0KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzE4NV8xMDc4KSI+DQo8cGF0aCBkPSJNMTc2LjYxMSAxMS4zNjU0TDE3OS4xNDIgOC44NDAzOUwxNzYuNjExIDYuMzE4MjVMMTc0LjA5OCA4Ljg0MDM5TDE3Ni42MTEgMTEuMzY1NFoiIGZpbGw9IiM0M0IwMkEiLz4NCjxwYXRoIGQ9Ik0xODAuMDEgOC44NDAzOUwxODIuNTMgNi4zMTgyNUwxODUuMDU3IDguODQwMzlMMTgyLjUzIDExLjM2NTRMMTgwLjAxIDguODQwMzlaIiBmaWxsPSIjNDNCMDJBIi8+DQo8cGF0aCBkPSJNMTcwLjU5MyA4Ljg0MDM5SDE1NC4yNFYxMy4wMjYzSDE2MC4wMDhWMzEuMDY1M0gxNjQuODIyVjEzLjAyNjNIMTcwLjU5M1Y4Ljg0MDM5WiIgZmlsbD0iIzQzQjAyQSIvPg0KPHBhdGggZD0iTTIwMy40OTggMjUuNzY4OEgyMDYuNTYxVjEzLjAyNjNIMTkxLjA3VjMxLjA2NTNIMTk1Ljg4MlYyNS43NzAzSDE5Ny44OTNMMjAxLjY5MiAzMS4wNjUzSDIwNy4yODJMMjAzLjQ5OCAyNS43NzAzVjI1Ljc2ODhaTTIwMS43NDggMjEuNTgyOUgxOTUuODgyVjE3LjIxMjJIMjAxLjc0OFYyMS41ODI5WiIgZmlsbD0iIzQzQjAyQSIvPg0KPHBhdGggZD0iTTIxMC4yODkgMzEuMDY1M0gyMTUuMDkxVjIzLjk5NzZIMjE4Ljc1NEMyMjAuNzY5IDIzLjk5NzYgMjIxLjkyMiAyNC4wMjIgMjIxLjkyMiAyNi4wNjEyVjMxLjA2NTNIMjI2LjczN1YyNS45Njk1QzIyNi43MzcgMjIuNDA2OSAyMjYuMjEyIDIwLjUzNjggMjIyLjAxMyAxOS45ODhMMjI3IDEzLjAyNzdIMjIxLjM4OEwyMTYuNTQgMTkuODA3NEgyMTUuMDkzVjEzLjAyNzdIMjEwLjI5VjMxLjA2NjhMMjEwLjI4OSAzMS4wNjUzWiIgZmlsbD0iIzQzQjAyQSIvPg0KPHBhdGggZD0iTTE4Mi41MyAyNC43NDI4VjEzLjAyNjNIMTg3LjM0OVYyNS4wNTM4QzE4Ny4zNDkgMjkuODYzIDE4NS4wODEgMzEuMjExNSAxNzkuNzk3IDMxLjIxMTVDMTcyLjU3NiAzMS4yMTE1IDE3MS44MDcgMjkuMzg1OCAxNzEuODA3IDI1LjA1MzhWMTMuMDI2M0gxNzYuNjEyVjI0Ljk1NjNDMTc2LjYxMiAyNy4wMDU2IDE3Ny43NyAyNy4wMjU2IDE3OS43OTcgMjcuMDI1NkMxODEuODI1IDI3LjAyNTYgMTgyLjUzIDI2Ljg1NTEgMTgyLjUzIDI0Ljc0MjhaIiBmaWxsPSIjNDNCMDJBIi8+DQo8cGF0aCBkPSJNMTI4LjYzNCAxOS45Mjc4QzEyNi42MTIgMTkuOTI3OCAxMjUuNDU5IDE5LjkxMzUgMTI1LjQ1OSAxNy44NjQyVjEzLjAyNjNIMTIwLjY0NlYxNy45NjZDMTIwLjY0NiAyMS42OTkgMTIxLjIxOCAyMy41NzM0IDEyNi4wMDcgMjQuMDE2MlYzMS4wNjM5SDEzMC44MlYyNC4wMjA1QzEzNC41NTMgMjMuNjMwOCAxMzYuMTgzIDIyLjA0NDQgMTM2LjE4MyAxNy45NjQ1VjEzLjAyNDlIMTMxLjM3N1YxNy42NDM1QzEzMS4zNzcgMTkuNzYxNiAxMzAuNjgxIDE5LjkyNjQgMTI4LjYzNCAxOS45MjY0VjE5LjkyNzhaIiBmaWxsPSIjNDNCMDJBIi8+DQo8cGF0aCBkPSJNMTE3LjYyMyAxNi45Njg2SDEwOS40MjNWMjAuMDQ5NkgxMTcuMTE1VjIzLjk5NzZIMTA5LjQyM1YyNy4xMjMxSDExNy43ODhWMzEuMDY1M0gxMDQuNjA5VjEzLjAyNjNIMTE3LjYyM1YxNi45Njg2WiIgZmlsbD0iIzQzQjAyQSIvPg0KPHBhdGggZD0iTTc2LjgwNTggMjcuMTIzMUg3MC44OTMxVjEzLjAyNjNINjYuMDc4MVYzMS4wNjUzSDgxLjYyMDhWMTMuMDI2M0g3Ni44MDU4VjI3LjEyMzFaIiBmaWxsPSIjNDNCMDJBIi8+DQo8cGF0aCBkPSJNMTUzLjAyNyAxNy4yMTIySDE0OC40MTJWMzEuMDY1M0gxNDMuNjAyVjE3LjIxMjJIMTM4Ljk4NFYxMy4wMjYzSDE1My4wMjdWMTcuMjEyMloiIGZpbGw9IiM0M0IwMkEiLz4NCjxwYXRoIGQ9Ik00NS44OTc5IDMxLjIxMTVINTAuNzA3MlYyMi4wNDU4SDU0LjM2NTdDNTYuMzg3NyAyMi4wNDU4IDU3LjU0MTMgMjIuMDc0NSA1Ny41NDEzIDI0LjExOTRWMzEuMjExNUg2Mi4zNTQ5VjI0LjAyMkM2Mi4zNTQ5IDIwLjQyOTQgNjEuODIxOCAxOC41NjUgNTcuNTMxMyAxOC4wMjQ3TDYyLjY2NTkgOC45ODUxNEg1Ny4wODcxTDUyLjA0NzEgMTcuODY0Mkg1MC43MDU4VjguOTg1MTRINDUuODk2NVYzMS4yMTAxTDQ1Ljg5NzkgMzEuMjExNVoiIGZpbGw9IiM0M0IwMkEiLz4NCjxwYXRoIGQ9Ik05MC4xNDkyIDEzLjAyNjNWMjAuMzYyQzkwLjE0OTIgMjIuODg4NCA5MC43NjI2IDI0LjQ1MDQgOTIuNDEwNiAyNi4yMDg4TDkzLjExNDIgMjYuOTQ4Mkw5My44NTA4IDI2LjIwODhDOTUuNDY4NyAyNC40NzYyIDk2LjA2NzcgMjIuODM1NCA5Ni4wNjc3IDIwLjM2MlYxMy4wMjYzSDEwMC44OFYyMC4zNjJDMTAwLjg4IDI2LjY4MDMgOTcuNjMxMSAyOS4xMTUgOTUuNzc2OCAzMS4wNjUzSDkwLjQ0MTZDODguNTk3MyAyOS4xMTM1IDg1LjM0NTcgMjYuNjc4OCA4NS4zNDU3IDIwLjM2MlYxMy4wMjYzSDkwLjE1MDdIOTAuMTQ5MloiIGZpbGw9IiM0M0IwMkEiLz4NCjxwYXRoIGQ9Ik0xOS4xODg0IDM3LjI3NzZMMTcuMjYzOCAzOC40NzdMMTUuOTkyNyAzNS4zOTQ2TDE5LjE4ODQgMzcuMjc2MVYzNy4yNzc2Wk0xNi4xMTc0IDI4LjgxOThMMTkuMjA1NiAzMC43MzI5TDE3LjM3ODQgMzEuOTY5NkwxNi4xMTc0IDI4LjgxOThaTTE2LjAxOTkgMjIuMTc3N0wxOS4yNTg2IDI0LjEzMDlMMTcuMzU5OCAyNS41MDUyTDE2LjAxOTkgMjIuMTc3N1pNMjEuMTU1OSAyNy41MkwyNC4zMjE1IDI1LjU1MjVMMjMuMDkzNCAyOC43NzgyTDIxLjE1NTkgMjcuNTJaTTE2LjA3MDEgMzIuMTEyOUwyMi4wMDU3IDM1LjcwOThMMjAuMjA4NyAzNi44NzYzTDE3LjEzMDUgMzUuMTQzOEwxNi4wNzAxIDMyLjExMjlaTTE4LjM5MTYgMzIuMzIwN0wyNC4yNjEzIDI4Ljc3MTFMMjMuMzE1NSAzMS42MjQyTDIwLjI2MDMgMzMuNjkwN0wxOC4zOTE2IDMyLjMyMDdaTTE2LjA3MjkgMjUuNjI1NUwyMi4wNTQ0IDI5LjA1OTFMMjAuMDgyNiAzMC40MDYyTDE3LjA5NjEgMjguNTk5MUwxNi4wNzI5IDI1LjYyNTVaTTE4LjMwNyAyNS44MzMzTDI0LjI2NDIgMjIuMjQ2NEwyMy4xODggMjUuMzE0NkwyMC4yODYxIDI3LjA2NzJMMTguMzA1NiAyNS44MzMzSDE4LjMwN1pNMTguMTIyMiAyMi4zOTk4SDIyLjEwMTdMMjAuMjEwMSAyMy44OTNMMTguMTIzNiAyMi4zOTk4SDE4LjEyMjJaTTIxLjE1NTkgMzMuOTE3MUwyNC4zMjE1IDMxLjk1MzhMMjMuMDkzNCAzNS4xNzk2TDIxLjE1NTkgMzMuOTE4NVYzMy45MTcxWk0yMC4xMDQxIDIwLjE0NTZDMjAuMTA0MSAyMC4xNDU2IDE2LjkwMjcgMTAuOTAyNSAxNi4yOTM2IDkuMDUyNDlDMTYuMDQxNCA4LjI5NTg1IDE1Ljk0MTEgNy42NTA5OCAxNi40MTgzIDcuMDIwNDVMMjAuMTAyNiAyLjE5MjU1TDIzLjc3OTggNy4wMjA0NUMyNC4yNjI3IDcuNjUwOTggMjQuMTU4MSA4LjI5NTg1IDIzLjkwODggOS4wNTI0OUMyMy4yOTk3IDEwLjkwNCAyMC4xMDQxIDIwLjE0NTYgMjAuMTA0MSAyMC4xNDU2Wk0zOC4yMTkxIDIxLjIwMzJMMjEuMjI5IDIxLjIwNjFMMjguOTcwMyAxNy4yMjM3QzMzLjI4NTEgMTUuMDAxIDM0LjcxMzkgMTYuODU4MiAzNi4yOTMxIDE4LjgxNThMMzguMjE5MSAyMS4yMDE4VjIxLjIwMzJaTTIwLjg1MzUgMjAuMzUwNUwyNi4xOTMgMTAuNzgwN0MyNi44ODUyIDkuNTQyNTkgMjguNjU2NCA4LjkyMzUyIDMwLjIwNTUgOS44NTM1NkwzNi4yMDU3IDEzLjQ1NzZMMzMuMTkzNCAxMy40Njc3QzMxLjg3MzYgMTMuNDY3NyAzMC44MjAzIDEzLjk3MjEgMjkuODYzIDE0LjU4NTRMMjAuODUzNSAyMC4zNTA1Wk0xLjk4MDQ3IDIxLjIwMzJMMy45MTA3NyAxOC44MTcyQzUuNDg3MTEgMTYuODU5NyA2LjkxNDQxIDE1LjAwMjUgMTEuMjMyMSAxNy4yMjUxTDE4Ljk3MiAyMS4yMDc1TDEuOTgxOSAyMS4yMDQ2TDEuOTgwNDcgMjEuMjAzMlpNMTkuMzQ0NiAyMC4zNTA1TDEwLjMzNjUgMTQuNTg1NEM5LjM4MDY2IDEzLjk3MjEgOC4zMjczOCAxMy40Njc3IDcuMDAwMzkgMTMuNDY3N0wzLjk5Mzg4IDEzLjQ1NzZMOS45OTI1NyA5Ljg1MzU2QzExLjU0NDUgOC45MjM1MiAxMy4zMTcyIDkuNTQyNTkgMTQuMDA2NSAxMC43ODA3TDE5LjM0NDYgMjAuMzUwNVpNMTguMDQ0OCAzOS4xMjMzTDI0LjI2MTMgMzUuNDQ3NkwyMy4wNzMzIDM5LjAyMDFDMjIuMTIwNCAzOS4xNTkxIDIxLjE0ODggMzkuMjM1MSAyMC4xNTQyIDM5LjIzNTFDMTkuNDQyIDM5LjIzNTEgMTguNzM5OCAzOS4xOTc4IDE4LjA0MzQgMzkuMTIxOUwxOC4wNDQ4IDM5LjEyMzNaIiBmaWxsPSIjNDNCMDJBIi8+DQo8cGF0aCBkPSJNMjAuMDk4MyAwQzguOTk5NDYgMCAwIDguOTk4MDMgMCAyMC4wOTgzQzAgMzEuMTk4NiA4Ljk5OTQ2IDQwLjE5NjYgMjAuMDk4MyA0MC4xOTY2QzMxLjE5NzIgNDAuMTk2NiA0MC4xOTgxIDMxLjE5ODYgNDAuMTk4MSAyMC4wOTgzQzQwLjE5ODEgOC45OTgwMyAzMS4yMDI5IDAgMjAuMDk4MyAwWk0yMC4wOTgzIDM5LjIzNzlDOS41MzExMiAzOS4yMzc5IDAuOTYxNTY3IDMwLjY2NyAwLjk2MTU2NyAyMC4wOTgzQzAuOTYxNTY3IDkuNTI5NjkgOS41MzExMiAwLjk1NDQwMiAyMC4wOTgzIDAuOTU0NDAyQzMwLjY2NTUgMC45NTQ0MDIgMzkuMjQ1MSA5LjUyOTY5IDM5LjI0NTEgMjAuMDk4M0MzOS4yNDUxIDMwLjY2NyAzMC42NzI3IDM5LjIzNzkgMjAuMDk4MyAzOS4yMzc5WiIgZmlsbD0iIzQzQjAyQSIvPg0KPC9nPg0KPGRlZnM+DQo8Y2xpcFBhdGggaWQ9ImNsaXAwXzE4NV8xMDc4Ij4NCjxyZWN0IHdpZHRoPSIyMjciIGhlaWdodD0iNDAuMTk2NiIgZmlsbD0id2hpdGUiLz4NCjwvY2xpcFBhdGg+DQo8L2RlZnM+DQo8L3N2Zz4NCg==" alt="Kuveyt Türk" width="164" height="30"></div>
+    <div class="field">
+      <p class="label">ALICI ADI VEYA TİCARİ UNVAN</p>
+      <p id="holder" class="value">Edes</p>
+      <button type="button" data-copy="holder">Alıcı adını kopyala</button>
+    </div>
+    <div class="field">
+      <p class="label">IBAN NUMARASI</p>
+      <p id="iban" class="value">TR22 0020 5000 0929 5175 6000 01</p>
+      <button type="button" data-copy="iban">IBAN’ı kopyala</button>
+    </div>
+  </section>
+  <section class="actions" aria-label="Paylaşım seçenekleri">
+    <a id="wa" target="_blank" rel="noopener noreferrer">WhatsApp ile paylaş</a>
+    <a id="sms">SMS ile paylaş</a>
+    <button type="button" class="all" data-copy="all">Tüm bilgileri kopyala</button>
+  </section>
+  <p id="feedback" role="status"></p>
+</main>
+<script>
+const holder = document.getElementById('holder').textContent.trim();
+const iban = document.getElementById('iban').textContent.replace(/\s/g, '');
+const all = ['Alıcı: ' + holder, 'Banka: Kuveyt Türk', 'IBAN: ' + iban].join('\n');
+const values = { holder, iban, all };
+const body = encodeURIComponent(all);
+document.getElementById('wa').href = 'https://wa.me/?text=' + body;
+const apple = /iPhone|iPad|iPod/.test(navigator.userAgent)
+  || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+document.getElementById('sms').href = (apple ? 'sms:&body=' : 'sms:?body=') + body;
+const feedback = document.getElementById('feedback');
+async function copyText(value) {
+  try {
+    await navigator.clipboard.writeText(value);
+    return true;
+  } catch {}
+  const input = document.createElement('textarea');
+  input.value = value;
+  input.readOnly = true;
+  input.style.cssText = 'position:fixed;opacity:0';
+  document.body.append(input);
+  input.select();
+  input.setSelectionRange(0, value.length);
+  try {
+    return document.execCommand('copy');
+  } catch {
+    return false;
+  } finally {
+    input.remove();
+  }
+}
+const messages = { holder: 'Alıcı adı kopyalandı.', iban: 'IBAN kopyalandı.', all: 'Tüm bilgiler kopyalandı.' };
+for (const button of document.querySelectorAll('[data-copy]')) {
+  button.addEventListener('click', async () => {
+    const key = button.dataset.copy;
+    feedback.textContent = await copyText(values[key])
+      ? messages[key] : 'Kopyalanamadı. Bilgileri seçip kopyalayabilirsiniz.';
+  });
+}
+</script>
+</body>
+</html>
